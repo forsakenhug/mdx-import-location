@@ -33,4 +33,3 @@ test('invalid byte boundaries do not yield false coordinates', () => {
   assert.throws(() => locateMdxImport('é', [{start:1,end:2}], 'x'), TypeError);
   assert.throws(() => locateMdxImport('é', [{start:0,end:3}], 'x'), RangeError);
 });
-

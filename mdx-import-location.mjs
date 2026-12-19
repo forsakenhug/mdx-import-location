@@ -27,4 +27,3 @@ export function locateMdxImport(source, esm, specifier) {
   }
   return undefined;
 }
-

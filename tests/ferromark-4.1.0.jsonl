@@ -1,0 +1,6 @@
+{"label":"plain","esm":[{"value":"import X from './missing'","start":0,"end":25}],"src":"import X from './missing'\n\n# Heading"}
+{"label":"indent","esm":[{"value":"import X from './missing'","start":2,"end":27}],"src":"  import X from './missing'\n\n# Heading"}
+{"label":"blank","esm":[{"value":"import {\n\n X\n} from './missing'","start":0,"end":31}],"src":"import {\n\n X\n} from './missing'\n\n# Heading"}
+{"label":"crlf","esm":[{"value":"import X from\r\n  './missing'","start":0,"end":28}],"src":"import X from\r\n  './missing'\r\n\r\n# Heading"}
+{"label":"quote","esm":[{"value":"import X from './missing'","start":26,"end":51}],"src":"> ```text\n> sample\n> ```\n\nimport X from './missing'\n\n# Heading"}
+{"label":"unicode","esm":[{"value":"import { café } from './missing'","start":10,"end":43}],"src":"á😀\r\n\r\nimport { café } from './missing'\r\n\r\n# Heading"}
